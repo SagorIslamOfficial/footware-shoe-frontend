@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- Title -->
+		<title>My Orders Details - Shoe Store</title>
+
+		<!-- All CSS Files -->
+		<!-- Bootstrap -->
+		<link href="assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet" />
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+		<!-- Main CSS -->
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body>
+		<!-- Main Start -->
+		<main id="website" class="__restMainPT" style="background-color: #e9e9e9">
+			<!-- Header Start -->
+			<header id="header">
+				<!-- Navbar -->
+				<nav class="navbar fixed-top navbar-expand-lg border-body __restHeaderBGcolor">
+					<div class="container">
+						<!-- Logo -->
+						<a class="navbar-brand __restMenuColor" href="index.html">SHOE</a>
+						<!-- Mobile Menu -->
+						<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+							<span class="navbar-toggler-icon"></span>
+						</button>
+						<!-- Menus -->
+						<div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+							<ul class="navbar-nav">
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="men.html">MEN</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="women.html">WOMEN</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="ready__made.html">READY MADE</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="made__to__order.html">MADE TO ORDER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="active__group__made.html">ACTIVE GROUP ORDER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="accessories.html">ACCESSORIES</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="leather__care.html">LEATHER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="custom__design.html">CUSTOM DESIGN</a></li>
+							</ul>
+						</div>
+
+						<!-- Cart & Serach -->
+						<div class="collapse navbar-collapse justify-content-end">
+							<a class="cartCountCss __restMenuColor" href="shopping__cart.html"><span>1</span>CART</a>
+							<a class="__restMenuColor" href="#">
+								<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+									<path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+								</svg>
+							</a>
+							<div class="__USER_login">
+								<a href="login__register.html"><i class="bi bi-person-circle __restMenuColor"></i></a>
+							</div>
+						</div>
+					</div>
+				</nav>
+			</header>
+			<!-- Header End -->
+
+			<!-- Section margin -->
+			<div class="mt-5 mb-5 overflow-hidden"></div>
+
+			<!-- Main Contant Start -->
+			<section>
+				<!-- My Orders Start -->
+				<div id="myOrdersDetails">
+					<div class="container">
+						<div class="myOrdersDetails">
+							<h3 class="mb-5 d-flex justify-content-between">Orders Details <a href="my_orders.html">All orders</a> <span class="text-success">Order ID: #254</span></h3>
+
+							<div class="orderDetailsStatus mb-4">
+								<div class="row">
+									<div class="col-md-3">
+										<div class="card border-0 bg-white p-3">
+											<i class="bi bi-person-arms-up"></i>
+											<div class="singleOrderDetailsStatusContent">
+												<h6 class="mb-1">CUSTOMER</h6>
+												<h4 class="mb-0">Sagor Islam</h4>
+											</div>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="card border-0 bg-white p-3">
+											<i class="bi bi-calendar-date"></i>
+											<div class="singleOrderDetailsStatusContent">
+												<h6 class="mb-1">ORDER DATE</h6>
+												<h4 class="mb-0">12-06-2024</h4>
+											</div>
+										</div>
+									</div>
+									<div class="col-md-3">
+										<div class="card border-0 bg-white p-3">
+											<i class="bi bi-mouse"></i>
+											<div class="singleOrderDetailsStatusContent">
+												<h6 class="mb-1">ORDER STATUS</h6>
+												<h4 class="mb-0 text-success">Shipped</h4>
+											</div>
+										</div>
+									</div>
+									<div class="col-md-3">
+										<div class="card border-0 bg-white p-3">
+											<i class="bi bi-card-checklist"></i>
+											<div class="singleOrderDetailsStatusContent">
+												<h6 class="mb-1">PAYMENT STATUS</h6>
+												<h4 class="mb-0 text-success">Paid</h4>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<div class="orderDetailsProductList">
+								<div class="row">
+									<div class="col-md-9">
+										<div class="orderDetailsProductListInner card border-0 bg-white">
+											<table class="table-responsive">
+												<thead class="">
+													<th>Image</th>
+													<th>Name</th>
+													<th>Price</th>
+													<th>Quantity</th>
+													<th>Total</th>
+												</thead>
+
+												<tbody>
+													<tr>
+														<td><img src="https://placehold.co/150x150" alt="" /></td>
+														<td>Leather shoe</td>
+														<td>$542.52</td>
+														<td>1</td>
+														<td>$542.52</td>
+													</tr>
+													<tr>
+														<td><img src="https://placehold.co/150x150" alt="" /></td>
+														<td>Boxi Shoe</td>
+														<td>$1020.5</td>
+														<td>1</td>
+														<td>$1020.5</td>
+													</tr>
+												</tbody>
+											</table>
+										</div>
+
+										<!-- Order Address -->
+										<div class="col-md-12 mt-4">
+											<div class="card border-0 bg-white">
+												<div class="row">
+													<div class="col-md-9">
+														<div class="orderDetailsAddress">
+															<h5 class="pb-3">Shipping Address</h5>
+															<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+														</div>
+													</div>
+
+													<div class="col-md-3">
+														<div class="orderDetailsPhone">
+															<h5 class="pb-3">Phone Number</h5>
+															<p>111-222-333-444</p>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+
+									<div class="col-md-3">
+										<div class="card border-0 bg-white">
+											<h4 class="pb-2">Summary</h4>
+											<div class="orderDetailsSummary">
+												<p class="subtotal d-flex justify-content-between">Subtotal: <span class="fw-bold">$218.00</span></p>
+												<!-- <p class="shipping">Estimated Shipping: Free</p> -->
+												<p class="promo d-flex justify-content-between">Discount: <span class="fw-bold">$21.8 (10%)</span></p>
+												<p class="order-total d-flex justify-content-between fw-bold mt-4ss">Order Total: <span>$196.20</span></p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- My Orders End -->
+
+				<!-- Section padding -->
+				<div class="section__padding"></div>
+			</section>
+			<!-- Main Contant End -->
+
+			<!-- Footer Start -->
+			<div id="footer">
+				<!-- Main Footer start -->
+				<div id="footer__main">
+					<div class="container">
+						<div class="row">
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>ABOUT US</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">History</a></li>
+											<li><a href="#">Jobs</a></li>
+											<li><a href="#">Blog</a></li>
+											<li><a href="#">Press Conatcts</a></li>
+											<li><a href="#">Store Locator</a></li>
+											<li><a href="#">Conatct</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>USEFULL LINKS</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">FAQs</a></li>
+											<li><a href="#">Delivary</a></li>
+											<li><a href="#">Returns</a></li>
+											<li><a href="#">Size Guide</a></li>
+											<li><a href="#">Students</a></li>
+											<li><a href="#">Gift Cards</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>CORPORATE AND LEGAL</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">Social Responsibility</a></li>
+											<li><a href="#">Our Community</a></li>
+											<li><a href="#">Accessibility Statement</a></li>
+											<li><a href="#">Privacy and Cookies Policy</a></li>
+											<li><a href="#">Terms & Conditions</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>SECURE ONLINE <span>SHOPPING WITH</span></h3>
+									<div class="footer__links pt-2">
+										<img src="assets/img/card/iPay.png" alt="" />
+										<img src="assets/img/card/visa.jpg" alt="" />
+										<img src="assets/img/card/master.png" alt="" />
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Main Footer End -->
+
+				<div class="divi__broder"></div>
+
+				<!-- Footer Copyright Start -->
+				<div id="footer__copyright">
+					<div class="container">
+						<div class="row">
+							<!-- Copyright Reserve -->
+							<div class="col">
+								<div class="footer__copyright_text">
+									<p>&#xa9; 2024 SAGORISLAM.DEV</p>
+								</div>
+							</div>
+
+							<!-- Company Social Media Links -->
+							<div class="col">
+								<div class="footer__copyright_social float-end">
+									<a href="#"><i class="bi bi-facebook"></i></a>
+									<a href="#"><i class="bi bi-twitter-x"></i></a>
+									<a href="#"><i class="bi bi-linkedin"></i></a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Footer Copyright End -->
+			</div>
+			<!-- Footer End -->
+		</main>
+		<!-- Main End -->
+
+		<!-- All JavaScript Files -->
+		<script src="assets/plugins/bootstrap/bootstrap.bundle.min.js"></script>
+		<!-- Main JS -->
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>

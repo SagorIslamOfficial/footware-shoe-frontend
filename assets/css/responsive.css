@@ -1,0 +1,171 @@
+/* X-Small devices (portrait phones, less than 576px) */
+/* No media query necessary for xs breakpoint as it's the default in Bootstrap */
+
+/* Base styles for mobile first approach */
+.container {
+    padding: 0 15px;
+  }
+  
+  #header {
+    height: auto !important;
+  }
+  
+  .navbar-brand {
+    font-size: 1.5rem;
+  }
+  
+  .navbar-nav {
+    margin-top: 1rem;
+  }
+  
+  .nav-item {
+    margin-bottom: 0.5rem;
+  }
+  
+  .hero_image h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+  
+  .banner__image__link {
+    margin-top: 2rem !important;
+    float: none !important;
+    display: inline-block;
+  }
+  
+  .treanding__top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .treanding__main_div {
+    justify-content: center;
+  }
+  
+  .single_product {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 2rem;
+  }
+  
+  #__banner img {
+    height: auto;
+  }
+  
+  .shop__women_item_banner,
+  .shop__men_item_banner {
+    margin-bottom: 2rem;
+  }
+  
+  .shop__women_item,
+  .shop__men_item {
+    margin-bottom: 1rem;
+  }
+  
+  .footer__single_part {
+    margin-bottom: 2rem;
+  }
+  
+  .footer__copyright_text,
+  .footer__copyright_social {
+    text-align: center;
+    float: none !important;
+  }
+  
+  .footer__copyright_social {
+    margin-top: 1rem;
+  }
+  
+  /* Small devices (landscape phones, 576px and up) */
+  @media (min-width: 576px) {
+    .hero_image h1 {
+      font-size: 2.5rem;
+    }
+  
+    .single_product {
+      width: calc(50% - 1rem);
+    }
+  }
+  
+  /* Medium devices (tablets, 768px and up) */
+  @media (min-width: 768px) {
+    .navbar-nav {
+      margin-left: auto;
+      margin-top: 0;
+    }
+  
+    .nav-item {
+      margin-bottom: 0;
+    }
+  
+    .hero_image h1 {
+      font-size: 3rem;
+    }
+  
+    .treanding__top {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+  
+    .footer__copyright_text,
+    .footer__copyright_social {
+      text-align: left;
+    }
+  
+    .footer__copyright_social {
+      float: right !important;
+      margin-top: 0;
+    }
+  }
+  
+  /* Large devices (desktops, 992px and up) */
+  @media (min-width: 992px) {
+    .single_product {
+      width: calc(33.333% - 1rem);
+    }
+  
+    .shop__women_item_banner,
+    .shop__men_item_banner {
+      height: 100%;
+    }
+  }
+  
+  /* X-Large devices (large desktops, 1200px and up) */
+  @media (min-width: 1200px) {
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+  
+    .hero_image h1 {
+      font-size: 3.5rem;
+    }
+  }
+  
+  /* XX-Large devices (larger desktops, 1400px and up) */
+  @media (min-width: 1400px) {
+    .container {
+      max-width: 1320px;
+    }
+  }
+  
+  /* Ensure images are responsive across all breakpoints */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  /* Flexbox utility classes */
+  .d-flex {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  .justify-content-between {
+    justify-content: space-between;
+  }
+  
+  .align-items-center {
+    align-items: center;
+  }

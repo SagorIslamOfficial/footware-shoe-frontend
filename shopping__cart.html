@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- Title -->
+		<title>Shopping Cart - Shoe Store</title>
+
+		<!-- All CSS Files -->
+		<!-- Bootstrap -->
+		<link href="assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet" />
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+		<!-- Main CSS -->
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body>
+		<!-- Main Start -->
+		<main id="website" class="__restMainPT" style="background-color: #e9e9e9">
+			<!-- Header Start -->
+			<header id="header">
+				<!-- Navbar -->
+				<nav class="navbar fixed-top navbar-expand-lg border-body __restHeaderBGcolor">
+					<div class="container">
+						<!-- Logo -->
+						<a class="navbar-brand __restMenuColor" href="index.html">SHOE</a>
+						<!-- Mobile Menu -->
+						<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+							<span class="navbar-toggler-icon"></span>
+						</button>
+						<!-- Menus -->
+						<div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+							<ul class="navbar-nav">
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="men.html">MEN</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="women.html">WOMEN</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="ready__made.html">READY MADE</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="made__to__order.html">MADE TO ORDER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="active__group__made.html">ACTIVE GROUP ORDER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="accessories.html">ACCESSORIES</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="leather__care.html">LEATHER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="custom__design.html">CUSTOM DESIGN</a></li>
+							</ul>
+						</div>
+
+						<!-- Cart & Serach -->
+						<div class="collapse navbar-collapse justify-content-end">
+							<a class="cartCountCss __restMenuColor" href="shopping__cart.html"><span>1</span>CART</a>
+							<a class="__restMenuColor" href="#">
+								<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+									<path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+								</svg>
+							</a>
+							<div class="__USER_login">
+								<a href="login__register.html"><i class="bi bi-person-circle __restMenuColor"></i></a>
+							</div>
+						</div>
+					</div>
+				</nav>
+			</header>
+			<!-- Header End -->
+
+			<!-- Section margin -->
+			<div class="mt-5 mb-5 overflow-hidden"></div>
+
+			<!-- Main Contant Start -->
+			<section>
+				<!-- Shopping Cart Start -->
+				<div id="shopping__cart">
+					<div class="container">
+						<!-- Shopping Cart Heading -->
+						<div class="shopping__cart__top">
+							<p>SHOPPING CART</p>
+						</div>
+
+						<!-- Shopping Cart main  -->
+						<div class="shopping__cart__main">
+							<div class="row">
+								<!-- Shopping Cart Products  -->
+								<div class="col-md-8">
+									<div class="shopping__products_div">
+										<!-- Shopping Cart Product single -->
+										<div class="shopping__product_solo">
+											<div class="d-flex align-items-center">
+												<div class="shopping__product_solo_image">
+													<img src="https://placehold.co/250x262" alt="" />
+												</div>
+
+												<div class="shopping__product_solo_details">
+													<h3>MEN'S SPASCAL LEATHER BOOTS - US 5 (38)</h3>
+													<p><span>Color:</span> BLACK BUTTERO LEATHER</p>
+													<p><span>Size:</span> US 5 (RU 34,5)</p>
+
+													<!-- Shopping product increase decrease -->
+													<div class="sps__plus_minus d-flex">
+														<div class="sps__plus_minus_div">
+															<span class="sps__minus">&minus;</span>
+															<span class="sps__qty">1</span>
+															<span class="sps__plus">&plus;</span>
+														</div>
+														<span class="sps__total_amount">168.00$</span>
+													</div>
+
+													<!-- Shopping product remove buttons -->
+													<div class="sps__remove_div">
+														<a class="sps__remove" href="#">Move To Favorite</a>
+														<a class="sps__remove" href="#">Remove</a>
+													</div>
+												</div>
+											</div>
+										</div>
+
+										<!-- Shopping Cart Product single -->
+										<div class="shopping__product_solo">
+											<div class="d-flex align-items-center">
+												<div class="shopping__product_solo_image">
+													<img src="https://placehold.co/250x262" alt="" />
+												</div>
+
+												<div class="shopping__product_solo_details">
+													<h3>MEN'S SPASCAL LEATHER BOOTS - US 5 (38)</h3>
+													<p>Color: BLACK BUTTERO LEATHER</p>
+													<p>Size: US 5 (RU 34,5)</p>
+
+													<!-- Shopping product increase decrease -->
+													<div class="sps__plus_minus d-flex">
+														<div class="sps__plus_minus_div">
+															<span class="btn sps__minus">&minus;</span>
+															<span class="sps__qty">2</span>
+															<span class="btn sps__plus">&plus;</span>
+														</div>
+														<span class="sps__total_amount">200.00$</span>
+													</div>
+
+													<!-- Shopping product remove buttons -->
+													<div class="sps__remove_div">
+														<a class="sps__remove" href="#">Move To Favorite</a>
+														<a class="sps__remove" href="#">Remove</a>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<!-- Shopping Cart Total -->
+								<div class="col-md-4">
+									<div class="shopping__cart_div">
+										<!-- Shopping Cart Total Calcualition -->
+										<div class="shopping__cart_total">
+											<h3 class="fw-bold pb-2">TOTAL</h3>
+
+											<!-- Shopping cart subtotal -->
+											<div class="shopping__cart_total_subtotal __SCTC d-flex justify-content-between">
+												<span>Subtotal</span>
+												<span>368.00$</span>
+											</div>
+
+											<!-- Shopping cart location -->
+											<div class="shopping__cart_total_country __SCTC d-flex justify-content-between">
+												<span>Delivery country</span>
+												<span>United Kingdom</span>
+											</div>
+
+											<!-- Shopping cart shipping cost -->
+											<!-- <div class="shopping__cart_total_shipping __SCTC d-flex justify-content-between">
+												<span>Estimated shipping</span>
+												<span>FREE</span>
+											</div> -->
+
+											<!-- Promo Code -->
+											<div class="shopping__cart_total_promo_code __SCTC d-flex justify-content-between align-items-center">
+												<span>Promo Code</span>
+												<div class="__PromoCodeInner">
+													<input type="text" class="form-control" id="scPromCode" placeholder="HappyEid" />
+												</div>
+												<button class="btn" type="button" id="applyPromoCodeButton">Apply</button>
+											</div>
+
+											<!-- Shopping cart total amount -->
+											<div class="shopping__cart_total_money d-flex justify-content-between">
+												<span>ORDER TOTAL</span>
+												<span>368.00$</span>
+											</div>
+
+											<!-- Shopping cart checkout -->
+											<div class="shopping__checkout">
+												<a class="btn btn-secondary" href="checkout.html">CHECKOUT</a>
+											</div>
+										</div>
+
+										<!-- Shopping supported payment card -->
+										<div class="shopping__suppoted__payment__card pt-3">
+											<img src="assets/img/card/visa.jpg" alt="" />
+											<img src="assets/img/card/master.png" alt="" />
+											<img src="assets/img/card/iPay.png" alt="" />
+										</div>
+
+										<!-- Shopping cart gift message -->
+										<div class="shopping__cart__promo__gift">
+											<div class="accordion accordion-flush" id="scPromoGiftMessage">
+												<!-- Gift message -->
+												<div class="accordion-item">
+													<h2 class="accordion-header">
+														<button class="accordion-button collapsed __SCPGbgColor" type="button" data-bs-toggle="collapse" data-bs-target="#flush-scGiftMessage" aria-expanded="false" aria-controls="flush-scGiftMessage">
+															ADD A GIFT MESSAGE
+														</button>
+													</h2>
+													<div id="flush-scGiftMessage" class="accordion-collapse collapse" data-bs-parent="#scPromoGiftMessage">
+														<div class="accordion-body">
+															<form class="row g-3">
+																<div class="form-floating mb-3">
+																	<textarea class="form-control" placeholder="Hey! Happy advance eid mubarak to you." id="scGiftMessageToYourFav" style="height: 100px"></textarea>
+																	<label for="scGiftMessageToYourFav">Gift Message</label>
+																</div>
+																<div class="col-auto scGiftMessageBuuton">
+																	<button type="submit" class="btn">SEND</button>
+																</div>
+															</form>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Product Details End -->
+
+				<!-- Section padding -->
+				<div class="section__padding"></div>
+
+				<!-- Maybe You Like Start -->
+				<div id="maybe__you__like">
+					<div class="container">
+						<!-- Maybe You Like Heading -->
+						<div class="maybe__you__like__top commonForSectionHeading pb-2">
+							<h1>MAYBE YOU LIKE</h1>
+						</div>
+
+						<!-- Maybe You Like Main Contants -->
+						<div id="productContainer" class="maybe__you__like__main __products_main_div d-flex gap-4 flex-wrap">
+							<!-- Single Item -->
+							<div class="single_product commonCssForSingleItemDiv product-card">
+								<a class="text-decoration-none text-dark" href="product__details.html">
+									<div class="single_product_image commonCssForSingleItemImage">
+										<img src="https://placehold.co/415x485" alt="" />
+										<span><i class="bi bi-heart"></i></span>
+									</div>
+
+									<div class="single_product_short commonCssForSingleItemDesc __singlePCforAP">
+										<h5>234 MEN'SPASCAL LEATHER BOOTS PLUS - US 5 (38)</h5>
+										<p>4 colors</p>
+										<span>$34</span>
+									</div>
+								</a>
+							</div>
+
+							<!-- Single Item -->
+							<div class="single_product commonCssForSingleItemDiv product-card">
+								<a class="text-decoration-none text-dark" href="product__details.html">
+									<div class="single_product_image commonCssForSingleItemImage">
+										<img src="https://placehold.co/415x485" alt="" />
+										<span><i class="bi bi-heart"></i></span>
+									</div>
+
+									<div class="single_product_short commonCssForSingleItemDesc __singlePCforAP">
+										<h5>766 COMBS LEATHER CASUAL SANK - US 8 (39)</h5>
+										<p>3 colors</p>
+										<span>$112</span>
+									</div>
+								</a>
+							</div>
+
+							<!-- Single Item -->
+							<div class="single_product commonCssForSingleItemDiv product-card">
+								<a class="text-decoration-none text-dark" href="product__details.html">
+									<div class="single_product_image commonCssForSingleItemImage">
+										<img src="https://placehold.co/415x485" alt="" />
+										<span><i class="bi bi-heart"></i></span>
+									</div>
+
+									<div class="single_product_short commonCssForSingleItemDesc __singlePCforAP">
+										<h5>543 DOUBLE STITCH LEATHER LACH UP SANDEL - US 4 (33)</h5>
+										<p>11 colors</p>
+										<span>$175</span>
+									</div>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Maybe You Like End -->
+
+				<!-- Section padding -->
+				<div class="section__padding"></div>
+			</section>
+			<!-- Main Contant End -->
+
+			<!-- Footer Start -->
+			<div id="footer">
+				<!-- Main Footer start -->
+				<div id="footer__main">
+					<div class="container">
+						<div class="row">
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>ABOUT US</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">History</a></li>
+											<li><a href="#">Jobs</a></li>
+											<li><a href="#">Blog</a></li>
+											<li><a href="#">Press Conatcts</a></li>
+											<li><a href="#">Store Locator</a></li>
+											<li><a href="#">Conatct</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>USEFULL LINKS</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">FAQs</a></li>
+											<li><a href="#">Delivary</a></li>
+											<li><a href="#">Returns</a></li>
+											<li><a href="#">Size Guide</a></li>
+											<li><a href="#">Students</a></li>
+											<li><a href="#">Gift Cards</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>CORPORATE AND LEGAL</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">Social Responsibility</a></li>
+											<li><a href="#">Our Community</a></li>
+											<li><a href="#">Accessibility Statement</a></li>
+											<li><a href="#">Privacy and Cookies Policy</a></li>
+											<li><a href="#">Terms & Conditions</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>SECURE ONLINE <span>SHOPPING WITH</span></h3>
+									<div class="footer__links pt-2">
+										<img src="assets/img/card/iPay.png" alt="" />
+										<img src="assets/img/card/visa.jpg" alt="" />
+										<img src="assets/img/card/master.png" alt="" />
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Main Footer End -->
+
+				<div class="divi__broder"></div>
+
+				<!-- Footer Copyright Start -->
+				<div id="footer__copyright">
+					<div class="container">
+						<div class="row">
+							<!-- Copyright Reserve -->
+							<div class="col">
+								<div class="footer__copyright_text">
+									<p>&#xa9; 2024 SAGORISLAM.DEV</p>
+								</div>
+							</div>
+
+							<!-- Company Social Media Links -->
+							<div class="col">
+								<div class="footer__copyright_social float-end">
+									<a href="#"><i class="bi bi-facebook"></i></a>
+									<a href="#"><i class="bi bi-twitter-x"></i></a>
+									<a href="#"><i class="bi bi-linkedin"></i></a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Footer Copyright End -->
+			</div>
+			<!-- Footer End -->
+		</main>
+		<!-- Main End -->
+
+		<!-- All JavaScript Files -->
+		<script src="assets/plugins/bootstrap/bootstrap.bundle.min.js"></script>
+		<!-- Main JS -->
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>

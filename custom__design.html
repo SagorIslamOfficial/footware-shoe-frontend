@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- Title -->
+		<title>Custom Design - Shoe Store</title>
+
+		<!-- All CSS Files -->
+		<!-- Bootstrap -->
+		<link href="assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet" />
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+		<!-- Main CSS -->
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<!-- Custom CSS -->
+	</head>
+	<body>
+		<!-- Main Start -->
+		<main id="website" class="__restMainPT" style="background-color: #e9e9e9">
+			<!-- Header Start -->
+			<header id="header">
+				<!-- Navbar -->
+				<nav class="navbar fixed-top navbar-expand-lg border-body __restHeaderBGcolor">
+					<div class="container">
+						<!-- Logo -->
+						<a class="navbar-brand __restMenuColor" href="index.html">SHOE</a>
+						<!-- Mobile Menu -->
+						<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+							<span class="navbar-toggler-icon"></span>
+						</button>
+						<!-- Menus -->
+						<div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+							<ul class="navbar-nav">
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="men.html">MEN</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="women.html">WOMEN</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="ready__made.html">READY MADE</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="made__to__order.html">MADE TO ORDER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="active__group__made.html">ACTIVE GROUP ORDER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="accessories.html">ACCESSORIES</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="leather__care.html">LEATHER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor active" aria-current="page" href="custom__design.html">CUSTOM DESIGN</a></li>
+							</ul>
+						</div>
+
+						<!-- Cart & Serach -->
+						<div class="collapse navbar-collapse justify-content-end">
+							<a class="cartCountCss __restMenuColor" href="shopping__cart.html"><span>1</span>CART</a>
+							<a class="__restMenuColor" href="#">
+								<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+									<path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+								</svg>
+							</a>
+							<div class="__USER_login">
+								<a href="login__register.html"><i class="bi bi-person-circle __restMenuColor"></i></a>
+							</div>
+						</div>
+					</div>
+				</nav>
+			</header>
+			<!-- Header End -->
+
+			<!-- Section margin -->
+			<div class="mt-5 mb-5 overflow-hidden"></div>
+
+			<!-- Main Content Start -->
+			<section>
+				<!-- Custom Design Start -->
+				<div id="__products">
+					<div class="container">
+						<!-- Shop by category Heading -->
+						<div class="__products__top">
+							<h6>Company Name - Custom Design</h6>
+						</div>
+
+						<!-- Custom Design HTML Markup will be here -->
+						<div class="custom-design-form">
+							<h3>Submit Your Custom Design</h3>
+							<form id="custom-design-form" action="" method="POST" enctype="multipart/form-data">
+								<div class="mb-4">
+									<label for="designFile" class="form-label">Upload Design <span>(images, sketches, CAD files)</span></label>
+									<input type="file" class="form-control" id="designFile" name="designFile[]" multiple required />
+								</div>
+
+								<!-- Progress Steps -->
+								<div class="progress-steps">
+									<h5>
+										Custom Measurements <span><a href="measure__shoe__size.html">(follow this page)</a></span>
+									</h5>
+									<div class="top">
+										<div class="progress"><span></span></div>
+										<div class="steps">
+											<div class="step active" data-step="1"><input type="text" class="step-input" placeholder="Step 1" /></div>
+											<div class="step" data-step="2"><input type="text" class="step-input" placeholder="Step 2" disabled /></div>
+											<div class="step" data-step="3"><input type="text" class="step-input" placeholder="Step 3" disabled /></div>
+											<div class="step" data-step="4"><input type="text" class="step-input" placeholder="Step 4" disabled /></div>
+										</div>
+										<!-- Add this container within your form where you want to display error messages -->
+										<div class="error-container"></div>
+									</div>
+
+									<div class="buttons">
+										<span class="btn btn-prev disabled" disabled>Prev</span>
+										<span class="btn btn-next">Next</span>
+									</div>
+								</div>
+
+								<div class="mb-4">
+									<label for="customizationRequests" class="form-label">Additional Customization Requests</label>
+									<textarea class="form-control" id="customizationRequests" name="customizationRequests" rows="4" placeholder="Enter any additional customization requests" required></textarea>
+								</div>
+
+								<div class="mb-4">
+									<h5 class="pb-2 fs-6 fw-bold" style="color: #555">Custom Information</h5>
+									<p class="fs-6 __ATagColor">Please <a href="login__register.html">Login</a> into your account to submite your design to us! Thank You.</p>
+								</div>
+
+								<button type="submit" class="btn customButton">Submit Design</button>
+							</form>
+						</div>
+					</div>
+				</div>
+				<!-- Custom Design End -->
+
+				<!-- Section padding -->
+				<div class="section__padding"></div>
+			</section>
+			<!-- Main Content End -->
+
+			<!-- Footer Start -->
+			<div id="footer">
+				<!-- Main Footer start -->
+				<div id="footer__main">
+					<div class="container">
+						<div class="row">
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>ABOUT US</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">History</a></li>
+											<li><a href="#">Jobs</a></li>
+											<li><a href="#">Blog</a></li>
+											<li><a href="#">Press Conatcts</a></li>
+											<li><a href="#">Store Locator</a></li>
+											<li><a href="#">Conatct</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>USEFULL LINKS</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">FAQs</a></li>
+											<li><a href="#">Delivary</a></li>
+											<li><a href="#">Returns</a></li>
+											<li><a href="#">Size Guide</a></li>
+											<li><a href="#">Students</a></li>
+											<li><a href="#">Gift Cards</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>CORPORATE AND LEGAL</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">Social Responsibility</a></li>
+											<li><a href="#">Our Community</a></li>
+											<li><a href="#">Accessibility Statement</a></li>
+											<li><a href="#">Privacy and Cookies Policy</a></li>
+											<li><a href="#">Terms & Conditions</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>SECURE ONLINE <span>SHOPPING WITH</span></h3>
+									<div class="footer__links pt-2">
+										<img src="assets/img/card/iPay.png" alt="" />
+										<img src="assets/img/card/visa.jpg" alt="" />
+										<img src="assets/img/card/master.png" alt="" />
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Main Footer End -->
+
+				<div class="divi__broder"></div>
+
+				<!-- Footer Copyright Start -->
+				<div id="footer__copyright">
+					<div class="container">
+						<div class="row">
+							<!-- Copyright Reserve -->
+							<div class="col">
+								<div class="footer__copyright_text">
+									<p>&#xa9; 2024 SAGORISLAM.DEV</p>
+								</div>
+							</div>
+
+							<!-- Company Social Media Links -->
+							<div class="col">
+								<div class="footer__copyright_social float-end">
+									<a href="#"><i class="bi bi-facebook"></i></a>
+									<a href="#"><i class="bi bi-twitter-x"></i></a>
+									<a href="#"><i class="bi bi-linkedin"></i></a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Footer Copyright End -->
+			</div>
+			<!-- Footer End -->
+		</main>
+		<!-- Main End -->
+
+		<!-- All JavaScript Files -->
+		<script src="assets/plugins/bootstrap/bootstrap.bundle.min.js"></script>
+		<!-- Main JS -->
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Horizontal Product Filter</title>
+		<style>
+			/* CSS styles */
+			.filter-container {
+				display: flex;
+				align-items: center;
+				margin-bottom: 20px;
+			}
+
+			.filter-button {
+				padding: 10px 20px;
+				background-color: #f0f0f0;
+				border: none;
+				border-radius: 5px;
+				cursor: pointer;
+				margin-right: 10px;
+			}
+
+			.dropdown {
+				position: relative;
+				margin-right: 20px;
+			}
+
+			.dropdown-content {
+				display: none;
+				position: absolute;
+				background-color: #f9f9f9;
+				min-width: 160px;
+				box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+				z-index: 1;
+			}
+
+			.dropdown-content a {
+				color: black;
+				padding: 12px 16px;
+				text-decoration: none;
+				display: block;
+			}
+
+			.dropdown-content a:hover {
+				background-color: #f1f1f1;
+			}
+
+			.selected {
+				background-color: #4caf50;
+				color: white;
+			}
+
+			.apply-button {
+				padding: 10px 20px;
+				background-color: #4caf50;
+				color: white;
+				border: none;
+				border-radius: 5px;
+				cursor: pointer;
+				margin-top: 10px;
+			}
+
+			.apply-button:hover {
+				background-color: #45a049;
+			}
+
+			/* Product card styles */
+			.product-card {
+				border: 1px solid #ddd;
+				border-radius: 5px;
+				padding: 20px;
+				margin-bottom: 20px;
+			}
+
+			.product-card h3 {
+				margin-top: 0;
+			}
+
+			/* Additional styles for the new section */
+			.additional-section {
+				display: flex;
+				align-items: center;
+				margin-left: auto;
+			}
+
+			.additional-section p {
+				margin-right: 10px; /* Add margin between the text and the select */
+			}
+
+			.selected-filters {
+				display: flex;
+				align-items: center;
+			}
+
+			.selected-filter {
+				padding: 5px 10px;
+				background-color: #4caf50;
+				color: white;
+				border-radius: 5px;
+				margin-right: 5px;
+			}
+
+			.selected-filter-close {
+				cursor: pointer;
+				margin-left: 5px;
+			}
+
+			/* Additional style for Clear All button */
+			.clear-all-button {
+				display: none;
+				padding: 10px 20px;
+				background-color: #f0f0f0;
+				border: none;
+				border-radius: 5px;
+				cursor: pointer;
+				margin-left: 10px;
+			}
+
+			/* Additional styles for the new section */
+			.abcd {
+				display: flex;
+			}
+
+			.claB {
+				display: flex;
+				margin-left: auto;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="filter-container">
+			<div class="dropdown">
+				<button id="sizeButton" class="filter-button" onclick="toggleDropdown('sizeDropdown')">SIZE (+)</button>
+				<div id="sizeDropdown" class="dropdown-content">
+					<a href="#" onclick="toggleSelection(event, this)">US 5 (38)</a>
+					<a href="#" onclick="toggleSelection(event, this)">US 9 (32)</a>
+					<a href="#" onclick="toggleSelection(event, this)">US 6 (36)</a>
+					<!-- Add more size options as needed -->
+					<button class="apply-button" onclick="applyFilters()">APPLY</button>
+				</div>
+			</div>
+			<div class="dropdown">
+				<button id="materialButton" class="filter-button" onclick="toggleDropdown('materialDropdown')">MATERIAL (+)</button>
+				<div id="materialDropdown" class="dropdown-content">
+					<a href="#" onclick="toggleSelection(event, this)">Cotton</a>
+					<a href="#" onclick="toggleSelection(event, this)">Polyester</a>
+					<a href="#" onclick="toggleSelection(event, this)">Nylon</a>
+					<!-- Add more material options as needed -->
+					<button class="apply-button" onclick="applyFilters()">APPLY</button>
+				</div>
+			</div>
+			<!-- Add more dropdowns as needed -->
+
+			<!-- Additional section -->
+			<div class="additional-section">
+				<p>Total Products: 135</p>
+				<select id="filterOptions" class="filter-dropdown" onchange="applyFilter(this.value)">
+					<option value="">Filter</option>
+					<option value="recommended">Recommended</option>
+					<option value="latest">Latest</option>
+					<option value="old">Old</option>
+					<option value="high-price">High Price</option>
+					<option value="low-price">Low Price</option>
+				</select>
+			</div>
+		</div>
+
+		<div class="abcd">
+			<!-- Selected filters section -->
+			<div class="selected-filters" id="selectedFilters"></div>
+			<!-- Clear All button -->
+			<div class="claB">
+				<button class="clear-all-button" onclick="clearAllFilters()">Clear All</button>
+			</div>
+		</div>
+
+		<!-- Demo products -->
+		<div id="productContainer">
+			<div class="product-card" data-size="US 5 (38)" data-material="Cotton" data-price="25">
+				<h3>Product 1</h3>
+				<p>Size: US 5 (38)</p>
+				<p>Material: Cotton</p>
+				<p>Price: $25</p>
+			</div>
+			<div class="product-card" data-size="US 9 (32)" data-material="Polyester" data-price="60">
+				<h3>Product 2</h3>
+				<p>Size: US 9 (32)</p>
+				<p>Material: Polyester</p>
+				<p>Price: $60</p>
+			</div>
+			<div class="product-card" data-size="US 6 (36)" data-material="Nylon" data-price="40">
+				<h3>Product 3</h3>
+				<p>Size: US 6 (36)</p>
+				<p>Material: Nylon</p>
+				<p>Price: $40</p>
+			</div>
+			<!-- Add more products as needed -->
+		</div>
+
+		<script>
+			// JavaScript function to toggle dropdown visibility and update button text
+			function toggleDropdown(dropdownId) {
+				var dropdown = document.getElementById(dropdownId);
+				var button = document.getElementById(dropdownId.replace("Dropdown", "Button"));
+
+				if (dropdown.style.display === "none" || dropdown.style.display === "") {
+					closeAllDropdowns();
+					dropdown.style.display = "block";
+					button.textContent = button.textContent.replace("+", "-");
+				} else {
+					dropdown.style.display = "none";
+					button.textContent = button.textContent.replace("-", "+");
+				}
+			}
+
+			// Function to close all dropdowns
+			function closeAllDropdowns() {
+				var dropdowns = document.getElementsByClassName("dropdown-content");
+				for (var i = 0; i < dropdowns.length; i++) {
+					dropdowns[i].style.display = "none";
+					var button = document.getElementById(dropdowns[i].id.replace("Dropdown", "Button"));
+					button.textContent = button.textContent.replace("-", "+");
+				}
+			}
+
+			// Function to toggle selection
+			function toggleSelection(event, element) {
+				event.preventDefault();
+				element.classList.toggle("selected");
+				event.stopPropagation(); // Prevents the event from bubbling up to the dropdown container
+			}
+
+			// Function to update selected filters display
+			function updateSelectedFilters() {
+				var selectedFiltersDiv = document.getElementById("selectedFilters");
+				selectedFiltersDiv.innerHTML = "";
+
+				var selectedElements = document.querySelectorAll(".selected");
+				selectedElements.forEach(function (element) {
+					var filterName = element.textContent;
+					var filterDiv = document.createElement("div");
+					filterDiv.classList.add("selected-filter");
+					filterDiv.textContent = filterName;
+
+					// Add a close button to remove the filter
+					var closeButton = document.createElement("span");
+					closeButton.classList.add("selected-filter-close");
+					closeButton.innerHTML = "&times;";
+					closeButton.onclick = function () {
+						element.classList.remove("selected");
+						updateSelectedFilters();
+						applyFilters(); // Update displayed products after removing filter
+					};
+
+					filterDiv.appendChild(closeButton);
+					selectedFiltersDiv.appendChild(filterDiv);
+				});
+
+				// If no filters are selected, display all products
+				if (selectedElements.length === 0) {
+					var productCards = document.querySelectorAll(".product-card");
+					productCards.forEach(function (card) {
+						card.style.display = "block";
+					});
+				}
+			}
+
+			// Function to apply filters
+			function applyFilters() {
+				updateSelectedFilters(); // Update selected filters display
+				toggleClearAllButton(); // Show the Clear All button after filters are applied
+
+				var selectedValues = [];
+				var selectedElements = document.querySelectorAll(".selected");
+				selectedElements.forEach(function (element) {
+					selectedValues.push(element.textContent);
+				});
+
+				// If no filters are selected, display all products
+				if (selectedValues.length === 0) {
+					var productCards = document.querySelectorAll(".product-card");
+					productCards.forEach(function (card) {
+						card.style.display = "block";
+					});
+					return; // Exit the function early
+				}
+
+				// Filter products based on selected values
+				var productCards = document.querySelectorAll(".product-card");
+				productCards.forEach(function (card) {
+					var size = card.getAttribute("data-size");
+					var material = card.getAttribute("data-material");
+
+					if (selectedValues.includes(size) || selectedValues.includes(material)) {
+						card.style.display = "block";
+					} else {
+						card.style.display = "none";
+					}
+				});
+			}
+
+			// Function to clear all selected filters
+			function clearAllFilters() {
+				var selectedElements = document.querySelectorAll(".selected");
+				selectedElements.forEach(function (element) {
+					element.classList.remove("selected");
+				});
+				updateSelectedFilters(); // Update selected filters display
+				applyFilters(); // Display all products
+			}
+
+			// Function to toggle visibility of Clear All button based on selected filters
+			function toggleClearAllButton() {
+				var clearAllButton = document.querySelector(".clear-all-button");
+				var selectedFilters = document.querySelectorAll(".selected");
+				clearAllButton.style.display = selectedFilters.length > 0 ? "block" : "none";
+			}
+
+			// Function to apply filter based on dropdown selection
+			function applyFilter(filterType) {
+				var productCards = document.querySelectorAll(".product-card");
+
+				// Reset display for all product cards
+				productCards.forEach(function (card) {
+					card.style.display = "block";
+				});
+
+				switch (filterType) {
+					case "recommended":
+						// Implement logic for recommended filter (if applicable)
+						break;
+					case "latest":
+						// Implement logic for latest filter (if applicable)
+						break;
+					case "old":
+						// Implement logic for old filter (if applicable)
+						break;
+					case "high-price":
+						// Filter products for high price
+						productCards = Array.from(productCards).sort(function (a, b) {
+							var priceA = parseFloat(a.getAttribute("data-price"));
+							var priceB = parseFloat(b.getAttribute("data-price"));
+							return priceB - priceA; // Sort from high to low price
+						});
+						break;
+					case "low-price":
+						// Filter products for low price
+						productCards = Array.from(productCards).sort(function (a, b) {
+							var priceA = parseFloat(a.getAttribute("data-price"));
+							var priceB = parseFloat(b.getAttribute("data-price"));
+							return priceA - priceB; // Sort from low to high price
+						});
+						break;
+					default:
+						// No filter selected
+						break;
+				}
+
+				// Re-append sorted products to the container
+				var productContainer = document.getElementById("productContainer");
+				productContainer.innerHTML = "";
+				productCards.forEach(function (card) {
+					productContainer.appendChild(card);
+				});
+			}
+
+			// Close the dropdown when the user clicks outside of it
+			window.onclick = function (event) {
+				if (!event.target.matches(".filter-button") && !event.target.matches(".apply-button") && !event.target.matches(".filter-dropdown")) {
+					closeAllDropdowns();
+				}
+			};
+		</script>
+	</body>
+</html>

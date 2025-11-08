@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- Title -->
+		<title>Leather Care - Shoe Store</title>
+
+		<!-- All CSS Files -->
+		<!-- Bootstrap -->
+		<link href="assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet" />
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+		<!-- Main CSS -->
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body>
+		<!-- Main Start -->
+		<main id="website" class="__restMainPT" style="background-color: #e9e9e9">
+			<!-- Header Start -->
+			<header id="header">
+				<!-- Navbar -->
+				<nav class="navbar fixed-top navbar-expand-lg border-body __restHeaderBGcolor">
+					<div class="container">
+						<!-- Logo -->
+						<a class="navbar-brand __restMenuColor" href="index.html">SHOE</a>
+						<!-- Mobile Menu -->
+						<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+							<span class="navbar-toggler-icon"></span>
+						</button>
+						<!-- Menus -->
+						<div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+							<ul class="navbar-nav">
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="men.html">MEN</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="women.html">WOMEN</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="ready__made.html">READY MADE</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="made__to__order.html">MADE TO ORDER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="active__group__made.html">ACTIVE GROUP ORDER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="accessories.html">ACCESSORIES</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor active" aria-current="page" href="leather__care.html">LEATHER</a></li>
+								<li class="nav-item"><a class="nav-link __restMenuColor" aria-current="page" href="custom__design.html">CUSTOM DESIGN</a></li>
+							</ul>
+						</div>
+
+						<!-- Cart & Serach -->
+						<div class="collapse navbar-collapse justify-content-end">
+							<a class="cartCountCss __restMenuColor" href="shopping__cart.html"><span>1</span>CART</a>
+							<a class="__restMenuColor" href="#">
+								<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+									<path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+								</svg>
+							</a>
+							<div class="__USER_login">
+								<a href="login__register.html"><i class="bi bi-person-circle __restMenuColor"></i></a>
+							</div>
+						</div>
+					</div>
+				</nav>
+			</header>
+			<!-- Header End -->
+
+			<!-- Section margin -->
+			<div class="mt-5 mb-5 overflow-hidden"></div>
+
+			<!-- Main Contant Start -->
+			<section>
+				<!-- Products Start -->
+				<div id="__products">
+					<div class="container">
+						<!-- Heading -->
+						<div class="__products__top">
+							<h6>Shoe - Men Boots</h6>
+						</div>
+
+						<!-- Product filter -->
+						<div class="filter-container d-flex justify-content-between">
+							<div class="avanced__filter d-flex">
+								<div class="dropdown">
+									<button id="sizeButton" class="filter-button" onclick="toggleDropdown('sizeDropdown')">SIZE</button>
+									<div id="sizeDropdown" class="dropdown-content">
+										<span onclick="toggleSelection(event, this)">US 5 (38)</span>
+										<span onclick="toggleSelection(event, this)">US 9 (32)</span>
+										<span onclick="toggleSelection(event, this)">US 6 (36)</span>
+										<span onclick="toggleSelection(event, this)">US 7 (31)</span>
+										<span onclick="toggleSelection(event, this)">US 8 (39)</span>
+										<span onclick="toggleSelection(event, this)">US 4 (33)</span>
+										<!-- Add more size options as needed -->
+										<button class="apply-button" onclick="applyFilters()">APPLY</button>
+									</div>
+								</div>
+
+								<div class="dropdown">
+									<button id="materialButton" class="filter-button" onclick="toggleDropdown('materialDropdown')">MATERIAL</button>
+									<div id="materialDropdown" class="dropdown-content">
+										<span onclick="toggleSelection(event, this)">Cotton</span>
+										<span onclick="toggleSelection(event, this)">Polyester</span>
+										<span onclick="toggleSelection(event, this)">Nylon</span>
+										<span onclick="toggleSelection(event, this)">Xyz</span>
+										<span onclick="toggleSelection(event, this)">Yzx</span>
+										<span onclick="toggleSelection(event, this)">Jxy</span>
+										<!-- Add more material options as needed -->
+										<button class="apply-button" onclick="applyFilters()">APPLY</button>
+									</div>
+								</div>
+							</div>
+
+							<!-- Additional section -->
+							<div class="additional-section">
+								<span>125 products</span>
+								<h6>SHORT BY:</h6>
+								<div class="second__filter d-flex">
+									<select id="filterOptions" class="filter-dropdown" onchange="applyFilter(this.value)">
+										<option value="recommended">Recommended</option>
+										<option value="latest">Latest</option>
+										<option value="old">Old</option>
+										<option value="high-price">High Price</option>
+										<option value="low-price">Low Price</option>
+									</select>
+								</div>
+							</div>
+						</div>
+
+						<!-- Selected filters section -->
+						<div class="selected-section d-flex">
+							<!-- Selected filters will show here -->
+							<div class="selected-filters" id="selectedFilters"></div>
+
+							<!-- Clear All button -->
+							<div class="selected-section-clear-all d-flex">
+								<button class="clear-all-button" onclick="clearAllFilters()">Clear All</button>
+							</div>
+						</div>
+
+						<!--All Men products -->
+						<div id="productContainer" class="__products_main_div d-flex gap-4 flex-wrap">
+							<!-- Single Item -->
+							<div class="single_product commonCssForSingleItemDiv product-card" data-price="128" data-size="US 5 (38)" data-material="Cotton">
+								<a class="text-decoration-none text-dark" href="product__details.html">
+									<div class="single_product_image commonCssForSingleItemImage">
+										<img src="https://placehold.co/415x485" alt="" />
+										<span><i class="bi bi-heart"></i></span>
+									</div>
+
+									<div class="single_product_short commonCssForSingleItemDesc __singlePCforAP">
+										<h5>1546 MEN'SPASCAL LEATHER BOOTS - US 5 (38)</h5>
+										<p>2 colors</p>
+										<span>$128</span>
+									</div>
+								</a>
+							</div>
+
+							<!-- Single Item -->
+							<div class="single_product commonCssForSingleItemDiv product-card" data-price="100" data-size="US 9 (32)" data-material="Polyester">
+								<a class="text-decoration-none text-dark" href="product__details.html">
+									<div class="single_product_image commonCssForSingleItemImage">
+										<img src="https://placehold.co/415x485" alt="" />
+										<span><i class="bi bi-heart"></i></span>
+									</div>
+
+									<div class="single_product_short commonCssForSingleItemDesc __singlePCforAP">
+										<h5>COMBS LEATHER CASUAL BOOTS - US 9 (32)</h5>
+										<p>3 colors</p>
+										<span>$100</span>
+									</div>
+								</a>
+							</div>
+
+							<!-- Single Item -->
+							<div class="single_product commonCssForSingleItemDiv product-card" data-price="75" data-size="US 6 (36)" data-material="Nylon">
+								<a class="text-decoration-none text-dark" href="product__details.html">
+									<div class="single_product_image commonCssForSingleItemImage">
+										<img src="https://placehold.co/415x485" alt="" />
+										<span><i class="bi bi-heart"></i></span>
+									</div>
+
+									<div class="single_product_short commonCssForSingleItemDesc __singlePCforAP">
+										<h5>DOUBLE STITCH LEATHER LACH UP BOOTS - US 6 (36)</h5>
+										<p>1 colors</p>
+										<span>$75</span>
+									</div>
+								</a>
+							</div>
+
+							<!-- Single Item -->
+							<div class="single_product commonCssForSingleItemDiv product-card" data-price="34" data-size="US 7 (31)" data-material="Xyz">
+								<a class="text-decoration-none text-dark" href="product__details.html">
+									<div class="single_product_image commonCssForSingleItemImage">
+										<img src="https://placehold.co/415x485" alt="" />
+										<span><i class="bi bi-heart"></i></span>
+									</div>
+
+									<div class="single_product_short commonCssForSingleItemDesc __singlePCforAP">
+										<h5>234 MEN'SPASCAL LEATHER BOOTS PLUS - US 5 (38)</h5>
+										<p>4 colors</p>
+										<span>$34</span>
+									</div>
+								</a>
+							</div>
+
+							<!-- Single Item -->
+							<div class="single_product commonCssForSingleItemDiv product-card" data-price="112" data-size="US 8 (39)" data-material="Yzx">
+								<a class="text-decoration-none text-dark" href="product__details.html">
+									<div class="single_product_image commonCssForSingleItemImage">
+										<img src="https://placehold.co/415x485" alt="" />
+										<span><i class="bi bi-heart"></i></span>
+									</div>
+
+									<div class="single_product_short commonCssForSingleItemDesc __singlePCforAP">
+										<h5>766 COMBS LEATHER CASUAL SANK - US 8 (39)</h5>
+										<p>3 colors</p>
+										<span>$112</span>
+									</div>
+								</a>
+							</div>
+
+							<!-- Single Item -->
+							<div class="single_product commonCssForSingleItemDiv product-card" data-price="175" data-size="US 4 (33)" data-material="Jxy">
+								<a class="text-decoration-none text-dark" href="product__details.html">
+									<div class="single_product_image commonCssForSingleItemImage">
+										<img src="https://placehold.co/415x485" alt="" />
+										<span><i class="bi bi-heart"></i></span>
+									</div>
+
+									<div class="single_product_short commonCssForSingleItemDesc __singlePCforAP">
+										<h5>543 DOUBLE STITCH LEATHER LACH UP SANDEL - US 4 (33)</h5>
+										<p>11 colors</p>
+										<span>$175</span>
+									</div>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Men Products End -->
+
+				<!-- Section padding -->
+				<div class="section__padding"></div>
+			</section>
+			<!-- Main Contant End -->
+
+			<!-- Footer Start -->
+			<div id="footer">
+				<!-- Main Footer start -->
+				<div id="footer__main">
+					<div class="container">
+						<div class="row">
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>ABOUT US</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">History</a></li>
+											<li><a href="#">Jobs</a></li>
+											<li><a href="#">Blog</a></li>
+											<li><a href="#">Press Conatcts</a></li>
+											<li><a href="#">Store Locator</a></li>
+											<li><a href="#">Conatct</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>USEFULL LINKS</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">FAQs</a></li>
+											<li><a href="#">Delivary</a></li>
+											<li><a href="#">Returns</a></li>
+											<li><a href="#">Size Guide</a></li>
+											<li><a href="#">Students</a></li>
+											<li><a href="#">Gift Cards</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>CORPORATE AND LEGAL</h3>
+									<div class="footer__links">
+										<ul>
+											<li><a href="#">Social Responsibility</a></li>
+											<li><a href="#">Our Community</a></li>
+											<li><a href="#">Accessibility Statement</a></li>
+											<li><a href="#">Privacy and Cookies Policy</a></li>
+											<li><a href="#">Terms & Conditions</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<!-- Single Footer Links -->
+							<div class="col-md-3">
+								<div class="footer__single_part">
+									<h3>SECURE ONLINE <span>SHOPPING WITH</span></h3>
+									<div class="footer__links pt-2">
+										<img src="assets/img/card/iPay.png" alt="" />
+										<img src="assets/img/card/visa.jpg" alt="" />
+										<img src="assets/img/card/master.png" alt="" />
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Main Footer End -->
+
+				<div class="divi__broder"></div>
+
+				<!-- Footer Copyright Start -->
+				<div id="footer__copyright">
+					<div class="container">
+						<div class="row">
+							<!-- Copyright Reserve -->
+							<div class="col">
+								<div class="footer__copyright_text">
+									<p>&#xa9; 2024 SAGORISLAM.DEV</p>
+								</div>
+							</div>
+
+							<!-- Company Social Media Links -->
+							<div class="col">
+								<div class="footer__copyright_social float-end">
+									<a href="#"><i class="bi bi-facebook"></i></a>
+									<a href="#"><i class="bi bi-twitter-x"></i></a>
+									<a href="#"><i class="bi bi-linkedin"></i></a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Footer Copyright End -->
+			</div>
+			<!-- Footer End -->
+		</main>
+		<!-- Main End -->
+
+		<!-- All JavaScript Files -->
+		<script src="assets/plugins/bootstrap/bootstrap.bundle.min.js"></script>
+		<!-- Main JS -->
+		<script src="assets/js/main.js"></script>
+
+		<script>
+			// JavaScript function to toggle dropdown visibility and update button text
+			function toggleDropdown(dropdownId) {
+				var dropdown = document.getElementById(dropdownId);
+				var button = document.getElementById(dropdownId.replace("Dropdown", "Button"));
+
+				if (dropdown.style.display === "none" || dropdown.style.display === "") {
+					closeAllDropdowns();
+					dropdown.style.display = "block";
+					button.classList.add("open");
+					button.classList.add("active"); // Add the active class
+				} else {
+					dropdown.style.display = "none";
+					button.classList.remove("open");
+					button.classList.remove("active"); // Remove the active class
+				}
+			}
+
+			// Function to close all dropdowns
+			function closeAllDropdowns() {
+				var dropdowns = document.getElementsByClassName("dropdown-content");
+				for (var i = 0; i < dropdowns.length; i++) {
+					dropdowns[i].style.display = "none";
+					var button = document.getElementById(dropdowns[i].id.replace("Dropdown", "Button"));
+					button.classList.remove("open");
+					button.classList.remove("active"); // Remove the active class from all buttons
+				}
+			}
+
+			// Function to toggle selection
+			function toggleSelection(event, element) {
+				event.preventDefault();
+				element.classList.toggle("selected");
+				event.stopPropagation(); // Prevents the event from bubbling up to the dropdown container
+			}
+
+			// Function to update selected filters display
+			function updateSelectedFilters() {
+				var selectedFiltersDiv = document.getElementById("selectedFilters");
+				selectedFiltersDiv.innerHTML = "";
+
+				var selectedElements = document.querySelectorAll(".selected");
+				selectedElements.forEach(function (element) {
+					var filterName = element.textContent;
+					var filterDiv = document.createElement("div");
+					filterDiv.classList.add("selected-filter");
+
+					// Add a close button to remove the filter
+					var closeButton = document.createElement("span");
+					closeButton.classList.add("selected-filter-close");
+					closeButton.innerHTML = "&times;";
+					closeButton.onclick = function () {
+						element.classList.remove("selected");
+						updateSelectedFilters();
+						applyFilters(); // Update displayed products after removing filter
+					};
+
+					filterDiv.appendChild(closeButton); // Add close button before filter name
+					filterDiv.appendChild(document.createTextNode(" " + filterName));
+
+					selectedFiltersDiv.appendChild(filterDiv);
+				});
+
+				// If no filters are selected, display all products
+				if (selectedElements.length === 0) {
+					var productCards = document.querySelectorAll(".product-card");
+					productCards.forEach(function (card) {
+						card.style.display = "block";
+					});
+				}
+			}
+
+			// Function to apply filters
+			function applyFilters() {
+				updateSelectedFilters(); // Update selected filters display
+				toggleClearAllButton(); // Show the Clear All button after filters are applied
+
+				var selectedValues = [];
+				var selectedElements = document.querySelectorAll(".selected");
+				selectedElements.forEach(function (element) {
+					selectedValues.push(element.textContent);
+				});
+
+				// If no filters are selected, display all products
+				if (selectedValues.length === 0) {
+					var productCards = document.querySelectorAll(".product-card");
+					productCards.forEach(function (card) {
+						card.style.display = "block";
+					});
+					return; // Exit the function early
+				}
+
+				// Filter products based on selected values
+				var productCards = document.querySelectorAll(".product-card");
+				productCards.forEach(function (card) {
+					var size = card.getAttribute("data-size");
+					var material = card.getAttribute("data-material");
+
+					if (selectedValues.includes(size) || selectedValues.includes(material)) {
+						card.style.display = "block";
+					} else {
+						card.style.display = "none";
+					}
+				});
+			}
+
+			// Function to clear all selected filters
+			function clearAllFilters() {
+				var selectedElements = document.querySelectorAll(".selected");
+				selectedElements.forEach(function (element) {
+					element.classList.remove("selected");
+				});
+				updateSelectedFilters(); // Update selected filters display
+				applyFilters(); // Display all products
+			}
+
+			// Function to toggle visibility of Clear All button based on selected filters
+			function toggleClearAllButton() {
+				var clearAllButton = document.querySelector(".clear-all-button");
+				var selectedFilters = document.querySelectorAll(".selected");
+				clearAllButton.style.display = selectedFilters.length > 0 ? "block" : "none";
+			}
+
+			// Function to apply filter based on dropdown selection
+			function applyFilter(filterType) {
+				var productCards = document.querySelectorAll(".product-card");
+
+				// Reset display for all product cards
+				productCards.forEach(function (card) {
+					card.style.display = "block";
+				});
+
+				switch (filterType) {
+					case "recommended":
+						// Implement logic for recommended filter (if applicable)
+						break;
+					case "latest":
+						// Implement logic for latest filter (if applicable)
+						break;
+					case "old":
+						// Implement logic for old filter (if applicable)
+						break;
+					case "high-price":
+						// Filter products for high price
+						productCards = Array.from(productCards).sort(function (a, b) {
+							var priceA = parseFloat(a.getAttribute("data-price"));
+							var priceB = parseFloat(b.getAttribute("data-price"));
+							return priceB - priceA; // Sort from high to low price
+						});
+						break;
+					case "low-price":
+						// Filter products for low price
+						productCards = Array.from(productCards).sort(function (a, b) {
+							var priceA = parseFloat(a.getAttribute("data-price"));
+							var priceB = parseFloat(b.getAttribute("data-price"));
+							return priceA - priceB; // Sort from low to high price
+						});
+						break;
+					default:
+						// No filter selected
+						break;
+				}
+
+				// Re-append sorted products to the container
+				var productContainer = document.getElementById("productContainer");
+				productContainer.innerHTML = "";
+				productCards.forEach(function (card) {
+					productContainer.appendChild(card);
+				});
+			}
+		</script>
+	</body>
+</html>
